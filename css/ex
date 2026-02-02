@@ -1,0 +1,60 @@
+      <img src="images/pilikula.jpg" alt="Pilikula Nisargadhama" />
+      <div class="place-info">
+        <h3>Pilikula Nisargadhama</h3>
+        <p>A nature and science park with zoo, lake, and heritage village.</p>
+      </div>
+    </div>
+
+    <div class="place-card" data-aos="fade-left">
+      <img src="images/Tannirbhavi.jpg" alt="Tannirbhavi Beach" />
+      <div class="place-info">
+        <h3>Tannirbhavi Beach</h3>
+        <p>Unwind with sea breeze, sunset views, and long coastal walks.</p>
+      </div>
+    </div>
+
+    <div class="place-card" data-aos="fade-right">
+      <img src="images/alo.jpeg" alt="St. Aloysius Chapel" />
+      <div class="place-info">
+        <h3>St. Aloysius Chapel</h3>
+        <p>Admire 19th-century Italian-style frescoes and stained glass art.</p>
+      </div>
+    </div>
+
+    <div class="place-card" data-aos="fade-left">
+      <img src="assets/market.jpg" alt="Central Market" />
+      <div class="place-info">
+        <h3>Central Market</h3>
+        <p>A lively market for fresh produce, spices, and coastal delicacies.</p>
+      </div>
+    </div>
+  </div>
+  <section style="padding: 2rem; text-align: center; z-index: 3; position: relative;">
+  <h2 style="color: #ffe082;">Explore Mangalore on Map</h2>
+  <p style="color: #fffde7;">See Mangalore’s most loved spots, beaches, and cultural heritage on the map.</p>
+
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3929.350974354795!2d74.82711257579603!3d12.914141016075922!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba35092fc5e81a1%3A0xc3a384f2e5bc879f!2sMangaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1696514600790!5m2!1sen!2sin"
+    width="100%"
+    height="450"
+    style="border: 0; border-radius: 16px; box-shadow: 0 8px 20px rgba(0,0,0,0.5); z-index: 2; position: relative;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</section>
+
+  <footer>
+    © 2025 Mangalore Mania | Developed by Yajna Shetty and Rudra Shetty
+  </footer>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+
+</body>
+</html>
